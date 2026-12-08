@@ -1,0 +1,1 @@
+"C:\Program Files\FlightGear 2024.1\bin\fgfs.exe" --native-fdm=socket,in,60,,5500,udp --fdm=external --aircraft=c172p
